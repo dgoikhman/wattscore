@@ -1,0 +1,25 @@
+workspace at Mon Dec 28 21:48:28 UTC 2026:
+total 564
+drwxr-xr-x 4 runner runner   4096 Dec 28 21:48 .
+drwxr-xr-x 8 runner runner   4096 Dec 28 21:48 ..
+-rw-r--r-- 1 runner runner     43 Dec 28 21:48 DIAG.txt
+-rw-r--r-- 1 runner runner    540 Dec 28 21:48 last_refresh.log
+-rw-r--r-- 1 runner runner   9959 Dec 28 21:48 leads.csv
+drwxr-xr-x 2 runner runner   4096 Dec 28 21:48 pro
+-rw-r--r-- 1 runner runner 537142 Dec 28 21:48 substations.csv
+drwxr-xr-x 2 runner runner   4096 Dec 28 21:48 test_fixtures
+--- log head ---
+=== run 52392595261 Mon Dec 28 21:48:15 UTC 2026 ===
+[substations] US-TX: 6237
+[substations] US-OH: 3173
+[substations] US-MI: 2920
+[done] 12330 substations -> /home/runner/work/wattscore/wattscore/data/substations.csv
+--- log wc ---
+9 data/last_refresh.log
+--- git status ---
+ M data/last_refresh.log
+ M data/leads.csv
+ M data/substations.csv
+?? data/DIAG.txt
+--- head commit ---
+4805e8d data: first live board — 72 scored TX closure leads
